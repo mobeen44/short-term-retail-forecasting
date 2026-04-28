@@ -1,0 +1,4 @@
+Policy,Holding Cost,Stockout Cost,Total Cost
+Naive,13907,159475,173382
+LGB Median,10866,167130,177996
+LGB Interval,15293,160130,175423
